@@ -369,6 +369,9 @@
     - name: Leonardo by Adobe
       url: https://leonardocolor.io/
       description: Color contrast generator.
+    - name: Qilivo Contrast Checker
+      url: https://qilivo.com/en/accessibility/contrast/
+      description: Compare two colors against WCAG text contrast thresholds before rounding the displayed ratio.
     - name: Tanaguru Contrast-Finder
       url: https://contrast-finder.tanaguru.com/
       description: For finding complementary colors.
