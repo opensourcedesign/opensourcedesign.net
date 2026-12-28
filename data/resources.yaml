@@ -175,10 +175,13 @@
       url: https://www.iconmonks.co/
       description: Free MIT icon library with over 6,000 icons in five weights, with packages for React, Vue, Flutter, SwiftUI and Jetpack Compose.
       links:
-        url: https://github.com/designmonks-llc/icon-monks
+        - text: GitHub
+          url: https://github.com/designmonks-llc/icon-monks
     - name: Iconoir
-
       url: https://iconoir.com/
+
+
+
       description: SVG icons, MIT licensed.
     - name: Inkscape Open Symbols
       url: https://github.com/PanderMusubi/inkscape-open-symbols
