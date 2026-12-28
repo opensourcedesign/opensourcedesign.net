@@ -170,7 +170,19 @@
       description: CC icons and free-to-use icon-font creation software.
     - name: IconMonstr
       url: https://iconmonstr.com/
-      description: A large collection of glyph icons, free to use and modify without attribution.
+      description: A large collection of glyph icons, 
+    - name: Icon Monks
+      url: https://www.iconmonks.co/
+      description: Free MIT icon library with over 6,000 icons in five weights, with packages for React, Vue, Flutter, SwiftUI and Jetpack Compose.
+      links:
+        - text: GitHub
+          url: https://github.com/designmonks-llc/icon-monks
+
+
+
+
+
+
     - name: Iconoir
       url: https://iconoir.com/
       description: SVG icons, MIT licensed.
