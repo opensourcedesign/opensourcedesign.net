@@ -4,6 +4,7 @@ status: searching
 date_posted: "2026-11-14"
 date: "2026-11-14T20:56:47.228Z"
 slug: "design-review-of-a-mac-app-that-runs-teams-of-ai-coding-agents"
+last_updated: "2026-12-28"
 organization: "Assieme"
 org_url: "https://github.com/MoatCast/assieme"
 license: "https://github.com/MoatCast/assieme/blob/main/LICENSE"
